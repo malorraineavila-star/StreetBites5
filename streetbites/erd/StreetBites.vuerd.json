@@ -1,0 +1,1216 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2400,
+    "height": 1600,
+    "scrollTop": 0,
+    "scrollLeft": 0,
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 0.8,
+    "show": 431,
+    "database": 4,
+    "databaseName": "streetbites",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 1,
+    "columnNameCase": 1,
+    "bracketType": 8,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "46f170a3-736b-4270-a9b3-b0bb1df23ba0",
+      "47e55e42-521f-48c5-bedc-ef9d677ba546",
+      "100653ea-6b02-4283-a272-b7124fd883f1",
+      "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+      "1de86b13-1b55-45e5-9cf6-03518488660a",
+      "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+      "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+      "e9fa5eb0-5a59-404e-8a11-d496d62efb22"
+    ],
+    "relationshipIds": [
+      "029f4a4f-ca2e-4354-866c-d52ac0b1ea57",
+      "dde9a272-51f4-483a-aa32-3e5f417318dc",
+      "581a6a12-9c39-4245-a7c2-c9b12b5c9a9b",
+      "d165bc22-25f8-4a91-b3fa-1a6574b85728",
+      "89761021-5f48-437e-9fcd-80f004f81f45",
+      "089ba839-0da5-46af-84d2-de0ecc86c68c",
+      "530f0c39-7eaf-4990-bcba-58c252a433ab"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "46f170a3-736b-4270-a9b3-b0bb1df23ba0": {
+        "id": "46f170a3-736b-4270-a9b3-b0bb1df23ba0",
+        "name": "CATEGORY",
+        "comment": "",
+        "columnIds": [
+          "cf06eb61-87b7-483d-a925-193d9dcb820b",
+          "9d47d030-cd36-4db3-8de6-e05e859e3b9b"
+        ],
+        "seqColumnIds": [
+          "cf06eb61-87b7-483d-a925-193d9dcb820b",
+          "9d47d030-cd36-4db3-8de6-e05e859e3b9b"
+        ],
+        "ui": {
+          "x": 480,
+          "y": 60,
+          "zIndex": 2,
+          "widthName": 64,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "47e55e42-521f-48c5-bedc-ef9d677ba546": {
+        "id": "47e55e42-521f-48c5-bedc-ef9d677ba546",
+        "name": "ADDRESS",
+        "comment": "",
+        "columnIds": [
+          "58ed093b-ea27-4482-bef0-cdcbc5252d4d",
+          "efd8d43b-4623-4203-a861-ae464c2a7a78",
+          "826a4836-debb-402a-9bff-e496170eb37d",
+          "2c7867b3-770b-4b5c-8a62-c49635cbb943",
+          "41a40a62-42c3-4aaa-9950-ec5caaaec9d6"
+        ],
+        "seqColumnIds": [
+          "58ed093b-ea27-4482-bef0-cdcbc5252d4d",
+          "efd8d43b-4623-4203-a861-ae464c2a7a78",
+          "826a4836-debb-402a-9bff-e496170eb37d",
+          "2c7867b3-770b-4b5c-8a62-c49635cbb943",
+          "41a40a62-42c3-4aaa-9950-ec5caaaec9d6"
+        ],
+        "ui": {
+          "x": 0,
+          "y": 380,
+          "zIndex": 3,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "100653ea-6b02-4283-a272-b7124fd883f1": {
+        "id": "100653ea-6b02-4283-a272-b7124fd883f1",
+        "name": "CUSTOMER",
+        "comment": "",
+        "columnIds": [
+          "1d68dc9e-58b2-4a9a-86fe-0e715b5bb047",
+          "0868e6f6-087b-4f0c-afb5-fabf95537b9f",
+          "88b90216-d029-42c6-b3b3-7808ea571ca5"
+        ],
+        "seqColumnIds": [
+          "1d68dc9e-58b2-4a9a-86fe-0e715b5bb047",
+          "0868e6f6-087b-4f0c-afb5-fabf95537b9f",
+          "88b90216-d029-42c6-b3b3-7808ea571ca5"
+        ],
+        "ui": {
+          "x": 480,
+          "y": 380,
+          "zIndex": 4,
+          "widthName": 64,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "e1c87a0b-1432-4045-aa22-a08c97cf7baa": {
+        "id": "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+        "name": "ITEM",
+        "comment": "",
+        "columnIds": [
+          "ca9b78ef-a7b8-443b-a926-a9508234418a",
+          "058d6ad6-b45d-47bc-bf51-1364c29a359b",
+          "6e72362e-500e-4fc2-9b70-d8d56170ab8c",
+          "5b8e9ef7-b4f7-4674-8a68-f291499a4b36"
+        ],
+        "seqColumnIds": [
+          "ca9b78ef-a7b8-443b-a926-a9508234418a",
+          "058d6ad6-b45d-47bc-bf51-1364c29a359b",
+          "6e72362e-500e-4fc2-9b70-d8d56170ab8c",
+          "5b8e9ef7-b4f7-4674-8a68-f291499a4b36"
+        ],
+        "ui": {
+          "x": 960,
+          "y": 60,
+          "zIndex": 5,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "1de86b13-1b55-45e5-9cf6-03518488660a": {
+        "id": "1de86b13-1b55-45e5-9cf6-03518488660a",
+        "name": "ORDERS",
+        "comment": "",
+        "columnIds": [
+          "db12ff8f-f7ba-4813-ae64-1eaf74701e99",
+          "5726383c-f076-4ccb-8714-37d0cf603bea",
+          "60d41b09-af0d-4a2f-9d09-375ff5f67f79",
+          "4f243072-721b-40fd-87a4-83d36183963b"
+        ],
+        "seqColumnIds": [
+          "db12ff8f-f7ba-4813-ae64-1eaf74701e99",
+          "5726383c-f076-4ccb-8714-37d0cf603bea",
+          "60d41b09-af0d-4a2f-9d09-375ff5f67f79",
+          "4f243072-721b-40fd-87a4-83d36183963b"
+        ],
+        "ui": {
+          "x": 960,
+          "y": 380,
+          "zIndex": 6,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544": {
+        "id": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+        "name": "ORDER_DETAILS",
+        "comment": "",
+        "columnIds": [
+          "71654560-5073-4e91-bd7e-7052ae65e3be",
+          "03e8d3be-0552-4509-a97b-f130267ceb69",
+          "48fb2880-578d-43fb-8485-3aee887db3a2",
+          "75738714-7ca6-4c38-93cf-761810e432ca",
+          "f7a347ef-b54d-478b-b518-dda53074ffdc"
+        ],
+        "seqColumnIds": [
+          "71654560-5073-4e91-bd7e-7052ae65e3be",
+          "03e8d3be-0552-4509-a97b-f130267ceb69",
+          "48fb2880-578d-43fb-8485-3aee887db3a2",
+          "75738714-7ca6-4c38-93cf-761810e432ca",
+          "f7a347ef-b54d-478b-b518-dda53074ffdc"
+        ],
+        "ui": {
+          "x": 1460,
+          "y": 120,
+          "zIndex": 7,
+          "widthName": 104,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "6102bc44-1f75-41d1-aa85-bed3479ebcea": {
+        "id": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+        "name": "SHIPMENT",
+        "comment": "",
+        "columnIds": [
+          "907d4b24-2bd8-4663-88e1-72a4640f2f4b",
+          "e0878560-8f8d-4b37-b9c4-813bb0660140",
+          "ff1c24ba-d119-441a-9ecb-ac4e86c6a0ff",
+          "b91dafab-11e9-48f0-8a5b-79a28df6f162",
+          "94a95f30-12d9-4174-bb68-2cdc2e3712a1",
+          "b192511f-3397-4fb2-968d-1156eaa2a27d"
+        ],
+        "seqColumnIds": [
+          "907d4b24-2bd8-4663-88e1-72a4640f2f4b",
+          "e0878560-8f8d-4b37-b9c4-813bb0660140",
+          "ff1c24ba-d119-441a-9ecb-ac4e86c6a0ff",
+          "b91dafab-11e9-48f0-8a5b-79a28df6f162",
+          "94a95f30-12d9-4174-bb68-2cdc2e3712a1",
+          "b192511f-3397-4fb2-968d-1156eaa2a27d"
+        ],
+        "ui": {
+          "x": 1460,
+          "y": 440,
+          "zIndex": 8,
+          "widthName": 64,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "e9fa5eb0-5a59-404e-8a11-d496d62efb22": {
+        "id": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+        "name": "PAYMENT",
+        "comment": "",
+        "columnIds": [
+          "7961b2e7-855d-4b1f-be78-6484d2482e5a",
+          "1894d0fb-560d-48b9-870b-0d444ad4af1b",
+          "178672ad-ce34-4bed-8731-630167da458a",
+          "2a85420d-a686-47e8-a4e6-cb2d67e79d32",
+          "d208989a-eb4f-4ed9-84e6-5cb5d081a385",
+          "dc78a81f-9c23-42f3-9a9a-43f8ad864637"
+        ],
+        "seqColumnIds": [
+          "7961b2e7-855d-4b1f-be78-6484d2482e5a",
+          "1894d0fb-560d-48b9-870b-0d444ad4af1b",
+          "178672ad-ce34-4bed-8731-630167da458a",
+          "2a85420d-a686-47e8-a4e6-cb2d67e79d32",
+          "d208989a-eb4f-4ed9-84e6-5cb5d081a385",
+          "dc78a81f-9c23-42f3-9a9a-43f8ad864637"
+        ],
+        "ui": {
+          "x": 1460,
+          "y": 720,
+          "zIndex": 9,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "cf06eb61-87b7-483d-a925-193d9dcb820b": {
+        "id": "cf06eb61-87b7-483d-a925-193d9dcb820b",
+        "tableId": "46f170a3-736b-4270-a9b3-b0bb1df23ba0",
+        "name": "category_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "9d47d030-cd36-4db3-8de6-e05e859e3b9b": {
+        "id": "9d47d030-cd36-4db3-8de6-e05e859e3b9b",
+        "tableId": "46f170a3-736b-4270-a9b3-b0bb1df23ba0",
+        "name": "category_name",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 91,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "58ed093b-ea27-4482-bef0-cdcbc5252d4d": {
+        "id": "58ed093b-ea27-4482-bef0-cdcbc5252d4d",
+        "tableId": "47e55e42-521f-48c5-bedc-ef9d677ba546",
+        "name": "address_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "efd8d43b-4623-4203-a861-ae464c2a7a78": {
+        "id": "efd8d43b-4623-4203-a861-ae464c2a7a78",
+        "tableId": "47e55e42-521f-48c5-bedc-ef9d677ba546",
+        "name": "add_type",
+        "comment": "",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "826a4836-debb-402a-9bff-e496170eb37d": {
+        "id": "826a4836-debb-402a-9bff-e496170eb37d",
+        "tableId": "47e55e42-521f-48c5-bedc-ef9d677ba546",
+        "name": "city",
+        "comment": "",
+        "dataType": "VARCHAR(60)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "2c7867b3-770b-4b5c-8a62-c49635cbb943": {
+        "id": "2c7867b3-770b-4b5c-8a62-c49635cbb943",
+        "tableId": "47e55e42-521f-48c5-bedc-ef9d677ba546",
+        "name": "street",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 84,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "41a40a62-42c3-4aaa-9950-ec5caaaec9d6": {
+        "id": "41a40a62-42c3-4aaa-9950-ec5caaaec9d6",
+        "tableId": "47e55e42-521f-48c5-bedc-ef9d677ba546",
+        "name": "zip_code",
+        "comment": "",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "1d68dc9e-58b2-4a9a-86fe-0e715b5bb047": {
+        "id": "1d68dc9e-58b2-4a9a-86fe-0e715b5bb047",
+        "tableId": "100653ea-6b02-4283-a272-b7124fd883f1",
+        "name": "cust_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "0868e6f6-087b-4f0c-afb5-fabf95537b9f": {
+        "id": "0868e6f6-087b-4f0c-afb5-fabf95537b9f",
+        "tableId": "100653ea-6b02-4283-a272-b7124fd883f1",
+        "name": "cust_name",
+        "comment": "",
+        "dataType": "VARCHAR(80)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 63,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "88b90216-d029-42c6-b3b3-7808ea571ca5": {
+        "id": "88b90216-d029-42c6-b3b3-7808ea571ca5",
+        "tableId": "100653ea-6b02-4283-a272-b7124fd883f1",
+        "name": "address_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "ca9b78ef-a7b8-443b-a926-a9508234418a": {
+        "id": "ca9b78ef-a7b8-443b-a926-a9508234418a",
+        "tableId": "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+        "name": "item_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "058d6ad6-b45d-47bc-bf51-1364c29a359b": {
+        "id": "058d6ad6-b45d-47bc-bf51-1364c29a359b",
+        "tableId": "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+        "name": "item_name",
+        "comment": "",
+        "dataType": "VARCHAR(80)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 63,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "6e72362e-500e-4fc2-9b70-d8d56170ab8c": {
+        "id": "6e72362e-500e-4fc2-9b70-d8d56170ab8c",
+        "tableId": "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+        "name": "category_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "5b8e9ef7-b4f7-4674-8a68-f291499a4b36": {
+        "id": "5b8e9ef7-b4f7-4674-8a68-f291499a4b36",
+        "tableId": "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+        "name": "price",
+        "comment": "",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 91,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "db12ff8f-f7ba-4813-ae64-1eaf74701e99": {
+        "id": "db12ff8f-f7ba-4813-ae64-1eaf74701e99",
+        "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+        "name": "order_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "5726383c-f076-4ccb-8714-37d0cf603bea": {
+        "id": "5726383c-f076-4ccb-8714-37d0cf603bea",
+        "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+        "name": "cust_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "60d41b09-af0d-4a2f-9d09-375ff5f67f79": {
+        "id": "60d41b09-af0d-4a2f-9d09-375ff5f67f79",
+        "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+        "name": "order_date",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "4f243072-721b-40fd-87a4-83d36183963b": {
+        "id": "4f243072-721b-40fd-87a4-83d36183963b",
+        "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+        "name": "total_amount",
+        "comment": "",
+        "dataType": "DECIMAL(10,2)",
+        "default": "0.00",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 84,
+          "widthComment": 60,
+          "widthDataType": 91,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "71654560-5073-4e91-bd7e-7052ae65e3be": {
+        "id": "71654560-5073-4e91-bd7e-7052ae65e3be",
+        "tableId": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+        "name": "order_detail_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 105,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "03e8d3be-0552-4509-a97b-f130267ceb69": {
+        "id": "03e8d3be-0552-4509-a97b-f130267ceb69",
+        "tableId": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+        "name": "order_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "48fb2880-578d-43fb-8485-3aee887db3a2": {
+        "id": "48fb2880-578d-43fb-8485-3aee887db3a2",
+        "tableId": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+        "name": "item_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "75738714-7ca6-4c38-93cf-761810e432ca": {
+        "id": "75738714-7ca6-4c38-93cf-761810e432ca",
+        "tableId": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+        "name": "quantity",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "f7a347ef-b54d-478b-b518-dda53074ffdc": {
+        "id": "f7a347ef-b54d-478b-b518-dda53074ffdc",
+        "tableId": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+        "name": "subtotal",
+        "comment": "",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 91,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "907d4b24-2bd8-4663-88e1-72a4640f2f4b": {
+        "id": "907d4b24-2bd8-4663-88e1-72a4640f2f4b",
+        "tableId": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+        "name": "shipment_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "e0878560-8f8d-4b37-b9c4-813bb0660140": {
+        "id": "e0878560-8f8d-4b37-b9c4-813bb0660140",
+        "tableId": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+        "name": "order_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "ff1c24ba-d119-441a-9ecb-ac4e86c6a0ff": {
+        "id": "ff1c24ba-d119-441a-9ecb-ac4e86c6a0ff",
+        "tableId": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+        "name": "ship_date",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 63,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "b91dafab-11e9-48f0-8a5b-79a28df6f162": {
+        "id": "b91dafab-11e9-48f0-8a5b-79a28df6f162",
+        "tableId": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+        "name": "delivery_date",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 91,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "94a95f30-12d9-4174-bb68-2cdc2e3712a1": {
+        "id": "94a95f30-12d9-4174-bb68-2cdc2e3712a1",
+        "tableId": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+        "name": "status",
+        "comment": "",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "b192511f-3397-4fb2-968d-1156eaa2a27d": {
+        "id": "b192511f-3397-4fb2-968d-1156eaa2a27d",
+        "tableId": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+        "name": "tracking_no",
+        "comment": "",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 4,
+        "ui": {
+          "keys": 0,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "7961b2e7-855d-4b1f-be78-6484d2482e5a": {
+        "id": "7961b2e7-855d-4b1f-be78-6484d2482e5a",
+        "tableId": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+        "name": "payment_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "1894d0fb-560d-48b9-870b-0d444ad4af1b": {
+        "id": "1894d0fb-560d-48b9-870b-0d444ad4af1b",
+        "tableId": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+        "name": "order_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "178672ad-ce34-4bed-8731-630167da458a": {
+        "id": "178672ad-ce34-4bed-8731-630167da458a",
+        "tableId": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+        "name": "payment_method",
+        "comment": "",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 98,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "2a85420d-a686-47e8-a4e6-cb2d67e79d32": {
+        "id": "2a85420d-a686-47e8-a4e6-cb2d67e79d32",
+        "tableId": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+        "name": "payment_date",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 84,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "d208989a-eb4f-4ed9-84e6-5cb5d081a385": {
+        "id": "d208989a-eb4f-4ed9-84e6-5cb5d081a385",
+        "tableId": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+        "name": "amount",
+        "comment": "",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 91,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "dc78a81f-9c23-42f3-9a9a-43f8ad864637": {
+        "id": "dc78a81f-9c23-42f3-9a9a-43f8ad864637",
+        "tableId": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+        "name": "status",
+        "comment": "",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 77,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      }
+    },
+    "relationshipEntities": {
+      "029f4a4f-ca2e-4354-866c-d52ac0b1ea57": {
+        "id": "029f4a4f-ca2e-4354-866c-d52ac0b1ea57",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "47e55e42-521f-48c5-bedc-ef9d677ba546",
+          "columnIds": [
+            "58ed093b-ea27-4482-bef0-cdcbc5252d4d"
+          ],
+          "x": 300,
+          "y": 420,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "100653ea-6b02-4283-a272-b7124fd883f1",
+          "columnIds": [
+            "88b90216-d029-42c6-b3b3-7808ea571ca5"
+          ],
+          "x": 480,
+          "y": 420,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "dde9a272-51f4-483a-aa32-3e5f417318dc": {
+        "id": "dde9a272-51f4-483a-aa32-3e5f417318dc",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "46f170a3-736b-4270-a9b3-b0bb1df23ba0",
+          "columnIds": [
+            "cf06eb61-87b7-483d-a925-193d9dcb820b"
+          ],
+          "x": 780,
+          "y": 100,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+          "columnIds": [
+            "6e72362e-500e-4fc2-9b70-d8d56170ab8c"
+          ],
+          "x": 960,
+          "y": 100,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "581a6a12-9c39-4245-a7c2-c9b12b5c9a9b": {
+        "id": "581a6a12-9c39-4245-a7c2-c9b12b5c9a9b",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "100653ea-6b02-4283-a272-b7124fd883f1",
+          "columnIds": [
+            "1d68dc9e-58b2-4a9a-86fe-0e715b5bb047"
+          ],
+          "x": 780,
+          "y": 420,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+          "columnIds": [
+            "5726383c-f076-4ccb-8714-37d0cf603bea"
+          ],
+          "x": 960,
+          "y": 420,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "d165bc22-25f8-4a91-b3fa-1a6574b85728": {
+        "id": "d165bc22-25f8-4a91-b3fa-1a6574b85728",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+          "columnIds": [
+            "db12ff8f-f7ba-4813-ae64-1eaf74701e99"
+          ],
+          "x": 1260,
+          "y": 420,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+          "columnIds": [
+            "03e8d3be-0552-4509-a97b-f130267ceb69"
+          ],
+          "x": 1460,
+          "y": 160,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "89761021-5f48-437e-9fcd-80f004f81f45": {
+        "id": "89761021-5f48-437e-9fcd-80f004f81f45",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "e1c87a0b-1432-4045-aa22-a08c97cf7baa",
+          "columnIds": [
+            "ca9b78ef-a7b8-443b-a926-a9508234418a"
+          ],
+          "x": 1260,
+          "y": 100,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "7df24751-a5c3-43d6-9d4c-c1b6fd8cf544",
+          "columnIds": [
+            "48fb2880-578d-43fb-8485-3aee887db3a2"
+          ],
+          "x": 1460,
+          "y": 160,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "089ba839-0da5-46af-84d2-de0ecc86c68c": {
+        "id": "089ba839-0da5-46af-84d2-de0ecc86c68c",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+          "columnIds": [
+            "db12ff8f-f7ba-4813-ae64-1eaf74701e99"
+          ],
+          "x": 1260,
+          "y": 420,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "6102bc44-1f75-41d1-aa85-bed3479ebcea",
+          "columnIds": [
+            "e0878560-8f8d-4b37-b9c4-813bb0660140"
+          ],
+          "x": 1460,
+          "y": 480,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      },
+      "530f0c39-7eaf-4990-bcba-58c252a433ab": {
+        "id": "530f0c39-7eaf-4990-bcba-58c252a433ab",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "1de86b13-1b55-45e5-9cf6-03518488660a",
+          "columnIds": [
+            "db12ff8f-f7ba-4813-ae64-1eaf74701e99"
+          ],
+          "x": 1260,
+          "y": 420,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "e9fa5eb0-5a59-404e-8a11-d496d62efb22",
+          "columnIds": [
+            "1894d0fb-560d-48b9-870b-0d444ad4af1b"
+          ],
+          "x": 1460,
+          "y": 760,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796210568571,
+          "createAt": 1796210568571
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}
